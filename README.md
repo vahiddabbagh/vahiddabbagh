@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm a Senior Full-Stack Software Engineer 👋
 
-<!--
-**vahiddabbagh/vahiddabbagh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Building scalable applications, reliable systems, and AI-powered solutions.
 
-Here are some ideas to get you started:
+I'm a **Senior Full-Stack Software Engineer** with 7+ years of experience designing, developing, and maintaining scalable web applications. I specialize in building end-to-end solutions, from system architecture and backend engineering to frontend development, cloud infrastructure, and deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My core technologies include **TypeScript, JavaScript, Node.js, React, Angular, PHP, Laravel, Java, Spring Boot, PostgreSQL, and AWS**.
+
+I'm also passionate about **Artificial Intelligence, LLMs, RAG architectures, and workflow automation**, exploring ways to integrate intelligent solutions into real-world applications.
+
+- 🚀 Experienced in building and maintaining production-grade applications.
+- 🏗️ Strong background in system architecture, backend engineering, and API design.
+- ☁️ Experienced with AWS, Docker, serverless computing, and cloud infrastructure.
+- 🤖 Building AI-powered applications using LLMs, LangChain, and RAG.
+- 👨‍💻 Passionate about clean code, software quality, and pragmatic engineering.
+- 🤝 Experienced in technical leadership, mentoring, and cross-functional collaboration.
+- 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
+
+⭐ *Building software that solves real problems, scales reliably, and creates lasting value.*
